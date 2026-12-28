@@ -7,7 +7,7 @@
 - **产品名**：SideInk（侧墨）
 - **中文副标题**：Markdown 实时编辑器
 - **英文副标题**：Markdown Live Editor
-- **npm 包名**：`dsh-sideink`（已发布 [`2.0.0`](https://www.npmjs.com/package/dsh-sideink)）
+- **npm 包名**：`dsh-sideink`（已发布 [`2.0.1`](https://www.npmjs.com/package/dsh-sideink)）
 - **检索词**：DSH、Markdown、实时编辑、Obsidian 风格、侧栏、批注、公式、KaTeX、图片、自动保存
 
 选择它而不是继续用 `MD Live Editor`：`MD` 既可能被理解为医学缩写，也不利于中文用户搜索；`dsh-markdown-editor`、`markdown-live-editor`、`dsh-live-markdown` 等直白名字在 npm 已经有人使用。SideInk 短、能形成品牌记忆，同时显示标题、描述、npm 关键词仍完整包含“Markdown / Live Editor / 实时编辑器 / 批注”，搜索功能词时不会丢失。
@@ -24,7 +24,7 @@ DSH 当前没有内置的官方商店，也不默认附带任何插件索引源�
 
 本机 Desktop profile 已经启用了“自定义插件索引”；不需要改 DSH 的官方目录。
 
-当前公开收录状态：`dsh-sideink@2.0.0` 已在 npm 和 GitHub 公开；已向[开放插件市场](https://dshopen.org/zh/)提交收录申请 [polang233/dsh-plugin-index#1392](https://github.com/polang233/dsh-plugin-index/issues/1392)，目前为 OPEN，等待维护方审核和索引重建。其他社区索引可按各自流程继续提交。
+当前公开收录状态：`dsh-sideink@2.0.1` 已在 npm 和 GitHub 公开；已向[开放插件市场](https://dshopen.org/zh/)提交收录申请 [polang233/dsh-plugin-index#1392](https://github.com/polang233/dsh-plugin-index/issues/1392)，目前为 OPEN，等待维护方审核和索引重建。其他社区索引可按各自流程继续提交。
 
 ## 推荐路径：进入开放插件市场
 
@@ -35,8 +35,9 @@ DSH 当前没有内置的官方商店，也不默认附带任何插件索引源�
 - [x] 在 GitHub 建立公开仓库 [`aadimao1030/dsh-sideink`](https://github.com/aadimao1030/dsh-sideink)，推送本目录，保留 MIT `LICENSE`。
 - [x] 在 `package.json` 填入真实的 `author`、`repository.url`、`homepage`。`name` 已是 `dsh-sideink`，`private` 已移除，`publishConfig.access` 为 `public`。
 - [x] 发布 `dsh-sideink@2.0.0` 到 npm，确认 `latest` 指向 `2.0.0`，并从 registry 全新安装验证。
+- [x] 发布 `dsh-sideink@2.0.1`，同步 AI 协作文案与 900×1096 高清动图；确认 `latest` 指向 `2.0.1`，registry 全新安装包含新版介绍和动图。
 - [x] 准备真实使用动图：`docs/usage.gif`（900×1096 原生右栏分辨率，9 帧）和静态预览 `docs/usage-poster.png`，同时演示两条主线：像 Obsidian 一样直接编辑并自动保存；选中 AI 给出的段落添加批注、保存高亮、在批注面板查看并一键整批发给 AI。只包含右侧栏和公开示例文件，没有私人会话内容。
-- [x] 建 Git tag `v2.0.0` 并发布 GitHub Release。
+- [x] 建 Git tag `v2.0.0` / `v2.0.1` 并发布 GitHub Release。
 
 ### 发布 npm（当前版本已完成；以下用于后续版本）
 
@@ -49,7 +50,7 @@ npm publish --access public
 npm view dsh-sideink version dist-tags
 ```
 
-`dsh-sideink` 没有运行时 npm 依赖，CodeMirror、KaTeX、Marked 已打进 `lib/client.js`；请保留构建产物一起发布。`prepublishOnly` 会在发布前重新构建、类型检查并运行测试。GitHub 仓库和 npm `2.0.0` 已经公开；后续版本发布和社区索引提交仍需由账号所有者完成。
+`dsh-sideink` 没有运行时 npm 依赖，CodeMirror、KaTeX、Marked 已打进 `lib/client.js`；请保留构建产物一起发布。`prepublishOnly` 会在发布前重新构建、类型检查并运行测试。GitHub 仓库和 npm `2.0.1` 已经公开；后续版本发布和社区索引提交仍需由账号所有者完成。
 
 ### 提交社区索引
 
@@ -95,8 +96,8 @@ npm view dsh-sideink version dist-tags
       },
       "versions": [
         {
-          "version": "2.0.0",
-          "publishTimestamp": 1798448967,
+          "version": "2.0.1",
+          "publishTimestamp": 1798452449,
           "source": { "type": "npm" },
           "engines": { "dsh": "^0.4.0-rc.1" }
         }
@@ -116,7 +117,7 @@ npm view dsh-sideink version dist-tags
 - 去掉 `private`，加入 npm 检索关键词、MIT 许可证和发布文件清单
 - 图标、双语元数据、安装与使用文档、真实 UI 测试
 - 公开 GitHub 仓库、仓库/主页/作者元数据、npm 检索关键词与发布前自动检查
-- 已公开发布 `dsh-sideink@2.0.0`，registry `latest` 已确认，自动生成的 `0.0.0-stage` 占位版本已标记弃用
+- 已公开发布 `dsh-sideink@2.0.0` 与 `2.0.1`，registry `latest` 已确认指向 `2.0.1`，自动生成的 `0.0.0-stage` 占位版本已标记弃用
 - 真实使用动图 `docs/usage.gif`、静态预览和演示文档 `docs/demo.md` / `docs/demo.svg`
 - 已向开放插件市场提交收录申请：[#1392](https://github.com/polang233/dsh-plugin-index/issues/1392)（OPEN，等待审核）
 

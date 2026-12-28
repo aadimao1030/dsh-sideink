@@ -4,7 +4,7 @@
 
 它是 Antigravity `md-live-editor` 的原生移植版，按 DSH 的插件模型重新实现，而不是简单包一层 MCP。公开发布的 npm 包名是 `dsh-sideink`。
 
-源码、问题反馈与版本发布：[github.com/aadimao1030/dsh-sideink](https://github.com/aadimao1030/dsh-sideink)。已发布 npm 包：[`dsh-sideink@2.0.0`](https://www.npmjs.com/package/dsh-sideink)。
+源码、问题反馈与版本发布：[github.com/aadimao1030/dsh-sideink](https://github.com/aadimao1030/dsh-sideink)。已发布 npm 包：[`dsh-sideink@2.0.1`](https://www.npmjs.com/package/dsh-sideink)。
 
 ![SideInk 使用演示：打开编辑器、选中文字添加批注、保存批注，并在批注面板中查看和发送](docs/usage.gif)
 
@@ -80,7 +80,7 @@ _真实 DSH 界面录制，保留完整 900 像素右栏宽度：先像 Obsidian
 
 ## 发布、收录与命名
 
-DSH 没有内置的官方商店，也不自带索引源；实验性的 **自定义插件索引** 让「发现」页读取用户自行添加的第三方 JSON 索引。`dsh-sideink@2.0.0` 已经发布到 npm，源码也已在 GitHub 公开。已向 [开放插件市场](https://dshopen.org/zh/) 提交收录申请：[#1392](https://github.com/polang233/dsh-plugin-index/issues/1392)，目前等待维护方审核和索引更新。[PUBLISHING.md](PUBLISHING.md) 保留了提交文案和索引条目示例。
+DSH 没有内置的官方商店，也不自带索引源；实验性的 **自定义插件索引** 让「发现」页读取用户自行添加的第三方 JSON 索引。`dsh-sideink@2.0.1` 已经发布到 npm，源码也已在 GitHub 公开。已向 [开放插件市场](https://dshopen.org/zh/) 提交收录申请：[#1392](https://github.com/polang233/dsh-plugin-index/issues/1392)，目前等待维护方审核和索引更新。[PUBLISHING.md](PUBLISHING.md) 保留了提交文案和索引条目示例。
 
 ## 安装与开发
 

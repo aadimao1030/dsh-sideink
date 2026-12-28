@@ -4,7 +4,7 @@
 
 It is a native port of the Antigravity `md-live-editor` plugin, rebuilt for DSH rather than wrapped in an MCP server. The public package name is `dsh-sideink`.
 
-Source, issues and releases: [github.com/aadimao1030/dsh-sideink](https://github.com/aadimao1030/dsh-sideink). Published package: [`dsh-sideink@2.0.0`](https://www.npmjs.com/package/dsh-sideink).
+Source, issues and releases: [github.com/aadimao1030/dsh-sideink](https://github.com/aadimao1030/dsh-sideink). Published package: [`dsh-sideink@2.0.1`](https://www.npmjs.com/package/dsh-sideink).
 
 ![SideInk usage demo: open the editor, select text to comment, save the annotation, and review it in the comments drawer](docs/usage.gif)
 
@@ -75,7 +75,7 @@ Ordinary Markdown links already open in this editor because it claims `*.md` and
 
 ## Publishing and discovery
 
-DSH has no built-in official store and ships no index source. Its optional **Discover** tab reads third-party JSON indexes that the user adds explicitly. `dsh-sideink@2.0.0` is now published on npm and its source is public on GitHub. Inclusion in [Open Plugin Market](https://dshopen.org/zh/) has been requested in [issue #1392](https://github.com/polang233/dsh-plugin-index/issues/1392) and is awaiting maintainer review. See [PUBLISHING.md](PUBLISHING.md) for the submission text and an example index entry.
+DSH has no built-in official store and ships no index source. Its optional **Discover** tab reads third-party JSON indexes that the user adds explicitly. `dsh-sideink@2.0.1` is now published on npm and its source is public on GitHub. Inclusion in [Open Plugin Market](https://dshopen.org/zh/) has been requested in [issue #1392](https://github.com/polang233/dsh-plugin-index/issues/1392) and is awaiting maintainer review. See [PUBLISHING.md](PUBLISHING.md) for the submission text and an example index entry.
 
 ## Install and develop
 
