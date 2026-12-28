@@ -4,6 +4,10 @@
 
 源码、问题反馈与版本发布：[github.com/aadimao1030/dsh-sideink](https://github.com/aadimao1030/dsh-sideink)。已发布 npm 包：[`dsh-sideink@2.0.0`](https://www.npmjs.com/package/dsh-sideink)。
 
+![SideInk 使用演示：打开编辑器、选中文字添加批注、保存批注，并在批注面板中查看和发送](docs/usage.gif)
+
+_真实 DSH 界面录制：从右侧栏引导打开 SideInk，实时编辑 Markdown，选中文字添加行级批注，保存后在批注面板中查看、编辑或发给助手。_
+
 ## 与原版的关键区别
 
 | Antigravity 原版 | DSH 原生版 |

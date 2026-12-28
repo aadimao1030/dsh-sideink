@@ -4,6 +4,10 @@
 
 Source, issues and releases: [github.com/aadimao1030/dsh-sideink](https://github.com/aadimao1030/dsh-sideink). Published package: [`dsh-sideink@2.0.0`](https://www.npmjs.com/package/dsh-sideink).
 
+![SideInk usage demo: open the editor, select text to comment, save the annotation, and review it in the comments drawer](docs/usage.gif)
+
+_Real DSH capture: open SideInk from the sidebar guide, edit Markdown live, select text to add a line comment, save it, then review the annotation and send it to chat._
+
 ## Why this is a DSH plugin, not an MCP bridge
 
 | Antigravity plugin | DSH port |
