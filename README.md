@@ -73,7 +73,7 @@ Ordinary Markdown links already open in this editor because it claims `*.md` and
 
 ## Publishing and discovery
 
-DSH has no built-in official store and ships no index source. Its optional **Discover** tab reads third-party JSON indexes that the user adds explicitly. `dsh-sideink@2.0.0` is now published on npm and its source is public on GitHub. The remaining discovery step is requesting inclusion in community indexes such as [Open Plugin Market](https://dshopen.org/zh/) using its [plugin submission form](https://github.com/polang233/dsh-plugin-index/issues/new?template=plugin-add.yml). See [PUBLISHING.md](PUBLISHING.md) for the prepared submission text and an example index entry.
+DSH has no built-in official store and ships no index source. Its optional **Discover** tab reads third-party JSON indexes that the user adds explicitly. `dsh-sideink@2.0.0` is now published on npm and its source is public on GitHub. Inclusion in [Open Plugin Market](https://dshopen.org/zh/) has been requested in [issue #1392](https://github.com/polang233/dsh-plugin-index/issues/1392) and is awaiting maintainer review. See [PUBLISHING.md](PUBLISHING.md) for the submission text and an example index entry.
 
 ## Install and develop
 

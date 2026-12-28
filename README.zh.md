@@ -78,7 +78,7 @@ _真实 DSH 界面录制：从右侧栏引导打开 SideInk，实时编辑 Markd
 
 ## 发布、收录与命名
 
-DSH 没有内置的官方商店，也不自带索引源；实验性的 **自定义插件索引** 让「发现」页读取用户自行添加的第三方 JSON 索引。`dsh-sideink@2.0.0` 已经发布到 npm，源码也已在 GitHub 公开。下一步的收录工作是向社区索引提交申请，例如 [开放插件市场](https://dshopen.org/zh/) 的 [插件收录表单](https://github.com/polang233/dsh-plugin-index/issues/new?template=plugin-add.yml)。[PUBLISHING.md](PUBLISHING.md) 里准备了提交文案和索引条目示例。
+DSH 没有内置的官方商店，也不自带索引源；实验性的 **自定义插件索引** 让「发现」页读取用户自行添加的第三方 JSON 索引。`dsh-sideink@2.0.0` 已经发布到 npm，源码也已在 GitHub 公开。已向 [开放插件市场](https://dshopen.org/zh/) 提交收录申请：[#1392](https://github.com/polang233/dsh-plugin-index/issues/1392)，目前等待维护方审核和索引更新。[PUBLISHING.md](PUBLISHING.md) 保留了提交文案和索引条目示例。
 
 ## 安装与开发
 

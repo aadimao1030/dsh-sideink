@@ -24,6 +24,8 @@ DSH 当前没有内置的官方商店，也不默认附带任何插件索引源�
 
 本机 Desktop profile 已经启用了“自定义插件索引”；不需要改 DSH 的官方目录。
 
+当前公开收录状态：`dsh-sideink@2.0.0` 已在 npm 和 GitHub 公开；已向[开放插件市场](https://dshopen.org/zh/)提交收录申请 [polang233/dsh-plugin-index#1392](https://github.com/polang233/dsh-plugin-index/issues/1392)，目前为 OPEN，等待维护方审核和索引重建。其他社区索引可按各自流程继续提交。
+
 ## 推荐路径：进入开放插件市场
 
 [开放插件市场 dshopen.org](https://dshopen.org/zh/) 是独立社区索引，不是 DeepSeek 官方商店。它的索引地址是 `https://dshopen.org/index.json`，在 DSH 的「发现 → 添加索引源」中可直接添加。其 [README](https://github.com/polang233/dsh-plugin-index) 要求的收录条件包括：公开源码、可安装的 npm 版本、明确的许可证；有自己的 Logo、完善描述和真实截图的插件优先审核。
@@ -116,8 +118,9 @@ npm view dsh-sideink version dist-tags
 - 公开 GitHub 仓库、仓库/主页/作者元数据、npm 检索关键词与发布前自动检查
 - 已公开发布 `dsh-sideink@2.0.0`，registry `latest` 已确认，自动生成的 `0.0.0-stage` 占位版本已标记弃用
 - 真实使用动图 `docs/usage.gif`、静态预览和演示文档 `docs/demo.md` / `docs/demo.svg`
+- 已向开放插件市场提交收录申请：[#1392](https://github.com/polang233/dsh-plugin-index/issues/1392)（OPEN，等待审核）
 
 尚未执行（需要你的账号或明确授权）：
 
-- 没有替你提交社区索引申请
+- 尚未收到开放插件市场的审核结果，也没有提交其他社区索引
 - 本次首次发布使用了带 Bypass 2FA 的临时 Granular Access Token；发布完成后应立即在 npm token 页面撤销该 token，并清理本机临时凭据
