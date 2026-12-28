@@ -1,7 +1,7 @@
 {
   "name": "dsh-sideink",
   "version": "2.0.0",
-  "description": "SideInk is an Obsidian-style live Markdown editor for the DeepSeek Harness right sidebar, with inline comments sent to chat, math, local images, auto-save and conflict protection.",
+  "description": "SideInk makes revising AI-written Markdown easier in the DeepSeek Harness right sidebar: annotate passages and send all comments to the AI to revise the document, or edit it directly with Obsidian-style live preview, math, images and auto-save.",
   "author": "Xiaodi Li (aadimao1030)",
   "homepage": "https://github.com/aadimao1030/dsh-sideink#readme",
   "repository": {

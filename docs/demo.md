@@ -17,3 +17,7 @@ $$
 | 批注交接 | DSH inputActions |
 
 ![SideInk](demo.svg)
+
+## 像 Obsidian 一样直接编辑
+
+直接修改这段文字，实时预览会自动保存。

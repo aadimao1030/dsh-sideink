@@ -1,12 +1,14 @@
 # SideInk · Markdown 实时编辑器 for DeepSeek Harness
 
-**SideInk（侧墨）** 是在 DSH 右侧栏中直接编辑 Markdown 的 Obsidian 风格实时编辑器。它移植自 Antigravity 的 `md-live-editor`，但不是把 MCP 服务搬过来，而是按 DSH 的插件模型重新实现。公开发布的 npm 包名是 `dsh-sideink`。
+**SideInk 让与 AI 一起修改 Markdown 更方便。** 直接打开 AI 给出的 Markdown 文档，在右侧栏选中需要修改的段落逐条添加行级批注，再一次发给 AI，让它按批注统一修改文档；也可以像 Obsidian 一样直接编辑，Markdown、公式、表格和本地图片实时渲染，修改自动保存。
+
+它是 Antigravity `md-live-editor` 的原生移植版，按 DSH 的插件模型重新实现，而不是简单包一层 MCP。公开发布的 npm 包名是 `dsh-sideink`。
 
 源码、问题反馈与版本发布：[github.com/aadimao1030/dsh-sideink](https://github.com/aadimao1030/dsh-sideink)。已发布 npm 包：[`dsh-sideink@2.0.0`](https://www.npmjs.com/package/dsh-sideink)。
 
 ![SideInk 使用演示：打开编辑器、选中文字添加批注、保存批注，并在批注面板中查看和发送](docs/usage.gif)
 
-_真实 DSH 界面录制：从右侧栏引导打开 SideInk，实时编辑 Markdown，选中文字添加行级批注，保存后在批注面板中查看、编辑或发给助手。_
+_真实 DSH 界面录制，保留完整 900 像素右栏宽度：先像 Obsidian 一样直接编辑并自动保存；再选中段落添加批注、在批注面板查看，并一键整批发给 AI 修改。_
 
 ## 与原版的关键区别
 

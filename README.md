@@ -1,12 +1,14 @@
 # SideInk — Markdown Live Editor for DeepSeek Harness
 
-**SideInk** is an Obsidian-style live Markdown editor for the DSH right sidebar. It is a port of the Antigravity `md-live-editor` plugin, rebuilt for DSH rather than wrapped in an MCP server. The public package name is `dsh-sideink`.
+**SideInk makes working with AI on Markdown much easier.** Open the Markdown document the AI just produced in the DSH right sidebar, select the passages that need work, leave precise line-anchored comments, then send all of them to the AI in one batch to revise the document. You can also edit it directly, Obsidian-style: Markdown, math, tables and local images render live while every change auto-saves.
+
+It is a native port of the Antigravity `md-live-editor` plugin, rebuilt for DSH rather than wrapped in an MCP server. The public package name is `dsh-sideink`.
 
 Source, issues and releases: [github.com/aadimao1030/dsh-sideink](https://github.com/aadimao1030/dsh-sideink). Published package: [`dsh-sideink@2.0.0`](https://www.npmjs.com/package/dsh-sideink).
 
 ![SideInk usage demo: open the editor, select text to comment, save the annotation, and review it in the comments drawer](docs/usage.gif)
 
-_Real DSH capture: open SideInk from the sidebar guide, edit Markdown live, select text to add a line comment, save it, then review the annotation and send it to chat._
+_Real DSH capture in full 900 px sidebar resolution: first edit the document directly and watch it auto-save; then select a passage, add a comment, review it in the comments drawer, and send the whole batch to the AI's composer in one click._
 
 ## Why this is a DSH plugin, not an MCP bridge
 

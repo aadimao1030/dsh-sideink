@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "SideInk — Markdown Live Editor",
-    "description": "SideInk is a native Markdown editor for the DSH right sidebar: Obsidian-style live preview, math, tables, local images, auto-save and conflict protection. Select text to add line comments and send them to the current chat. A .md file link opens here automatically with no extra tool call.",
+    "description": "SideInk makes revising Markdown with AI easier: open the document the AI produced in the DSH right sidebar, select passages to add line-anchored comments, then send the whole batch to the AI to revise the file. Or edit it directly like Obsidian with live math, tables, local images and auto-save. Opens from any .md link with no MCP setup.",
     "detail": "README.md"
   }
 }

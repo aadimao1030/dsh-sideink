@@ -35,7 +35,7 @@ DSH 当前没有内置的官方商店，也不默认附带任何插件索引源�
 - [x] 在 GitHub 建立公开仓库 [`aadimao1030/dsh-sideink`](https://github.com/aadimao1030/dsh-sideink)，推送本目录，保留 MIT `LICENSE`。
 - [x] 在 `package.json` 填入真实的 `author`、`repository.url`、`homepage`。`name` 已是 `dsh-sideink`，`private` 已移除，`publishConfig.access` 为 `public`。
 - [x] 发布 `dsh-sideink@2.0.0` 到 npm，确认 `latest` 指向 `2.0.0`，并从 registry 全新安装验证。
-- [x] 准备真实使用动图：`docs/usage.gif`（640×780，6 帧）和静态预览 `docs/usage-poster.png`，内容为侧栏入口、实时预览、选中文字、批注编辑/保存、批注面板；只包含右侧栏和公开示例文件，没有私人会话内容。
+- [x] 准备真实使用动图：`docs/usage.gif`（900×1096 原生右栏分辨率，9 帧）和静态预览 `docs/usage-poster.png`，同时演示两条主线：像 Obsidian 一样直接编辑并自动保存；选中 AI 给出的段落添加批注、保存高亮、在批注面板查看并一键整批发给 AI。只包含右侧栏和公开示例文件，没有私人会话内容。
 - [x] 建 Git tag `v2.0.0` 并发布 GitHub Release。
 
 ### 发布 npm（当前版本已完成；以下用于后续版本）
@@ -56,7 +56,7 @@ npm view dsh-sideink version dist-tags
 打开 [插件收录表单](https://github.com/polang233/dsh-plugin-index/issues/new?template=plugin-add.yml)，标题保留 `[plugin-add]`，按下面内容填写：
 
 - **插件地址**：`dsh-sideink`（源码：https://github.com/aadimao1030/dsh-sideink）
-- **简短说明**：SideInk 是 DSH 右侧栏的 Markdown 实时编辑器：Obsidian 风格即时预览、公式/表格/图片、自动保存和冲突保护；选中文字即可添加行级批注，并把带行号和原文引用的批注清单直接插入当前对话。原生右侧栏标签、DSH 主题与本地化，无需 MCP。
+- **简短说明**：SideInk 让与 AI 一起修改 Markdown 更方便：直接打开 AI 给出的 Markdown 文档，选中需要修改的段落逐条添加行级批注，再一次发给 AI，让它按批注统一修改文档；也可以像 Obsidian 一样直接编辑，Markdown、公式、表格和本地图片实时渲染，修改自动保存。原生 DSH 右侧栏标签、主题与本地化，无需 MCP。
 - **插件实际效果**：`docs/usage.gif` 是真实 DSH 操作动图；可附 GitHub raw 链接，或从中截取 1–6 张关键帧上传。
 - **补充信息**：MIT；测试环境 DSH 0.4.0-rc.1 / Desktop macOS；源码仓库和 npm 版本链接；支持 `*.md` / `*.markdown`。
 
