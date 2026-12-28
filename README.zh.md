@@ -2,7 +2,7 @@
 
 **SideInk（侧墨）** 是在 DSH 右侧栏中直接编辑 Markdown 的 Obsidian 风格实时编辑器。它移植自 Antigravity 的 `md-live-editor`，但不是把 MCP 服务搬过来，而是按 DSH 的插件模型重新实现。公开发布的 npm 包名是 `dsh-sideink`。
 
-源码、问题反馈与版本发布：[github.com/aadimao1030/dsh-sideink](https://github.com/aadimao1030/dsh-sideink)。
+源码、问题反馈与版本发布：[github.com/aadimao1030/dsh-sideink](https://github.com/aadimao1030/dsh-sideink)。已发布 npm 包：[`dsh-sideink@2.0.0`](https://www.npmjs.com/package/dsh-sideink)。
 
 ## 与原版的关键区别
 
@@ -74,11 +74,11 @@
 
 ## 发布、收录与命名
 
-DSH 没有内置的官方商店，也不自带索引源；实验性的 **自定义插件索引** 让「发现」页读取用户自行添加的第三方 JSON 索引。面向公众的路径是：把 `dsh-sideink` 发布到 npm，公开源码仓库，然后向社区索引提交收录，例如 [开放插件市场](https://dshopen.org/zh/) 的 [插件收录表单](https://github.com/polang233/dsh-plugin-index/issues/new?template=plugin-add.yml)。[PUBLISHING.md](PUBLISHING.md) 里准备了发布检查、提交文案和索引条目示例。
+DSH 没有内置的官方商店，也不自带索引源；实验性的 **自定义插件索引** 让「发现」页读取用户自行添加的第三方 JSON 索引。`dsh-sideink@2.0.0` 已经发布到 npm，源码也已在 GitHub 公开。下一步的收录工作是向社区索引提交申请，例如 [开放插件市场](https://dshopen.org/zh/) 的 [插件收录表单](https://github.com/polang233/dsh-plugin-index/issues/new?template=plugin-add.yml)。[PUBLISHING.md](PUBLISHING.md) 里准备了提交文案和索引条目示例。
 
 ## 安装与开发
 
-在 DSH 的 **插件 → 添加插件** 中选择本目录作为本地插件目录，或让插件管理器以本包目录为目标安装。安装后它只声明一个 Host 行和 `dsh.client` 浏览器半边。
+在 DSH 插件管理器中使用 `dsh-sideink` 作为包 spec 安装已发布的 npm 包，或在 **插件 → 添加插件** 中选择本目录作为本地插件目录进行开发安装。安装后它只声明一个 Host 行和 `dsh.client` 浏览器半边。
 
 ```sh
 npm install

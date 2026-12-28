@@ -7,7 +7,7 @@
 - **产品名**：SideInk（侧墨）
 - **中文副标题**：Markdown 实时编辑器
 - **英文副标题**：Markdown Live Editor
-- **npm 包名**：`dsh-sideink`（本次检查时 npm 尚未被占用）
+- **npm 包名**：`dsh-sideink`（已发布 [`2.0.0`](https://www.npmjs.com/package/dsh-sideink)）
 - **检索词**：DSH、Markdown、实时编辑、Obsidian 风格、侧栏、批注、公式、KaTeX、图片、自动保存
 
 选择它而不是继续用 `MD Live Editor`：`MD` 既可能被理解为医学缩写，也不利于中文用户搜索；`dsh-markdown-editor`、`markdown-live-editor`、`dsh-live-markdown` 等直白名字在 npm 已经有人使用。SideInk 短、能形成品牌记忆，同时显示标题、描述、npm 关键词仍完整包含“Markdown / Live Editor / 实时编辑器 / 批注”，搜索功能词时不会丢失。
@@ -32,10 +32,11 @@ DSH 当前没有内置的官方商店，也不默认附带任何插件索引源�
 
 - [x] 在 GitHub 建立公开仓库 [`aadimao1030/dsh-sideink`](https://github.com/aadimao1030/dsh-sideink)，推送本目录，保留 MIT `LICENSE`。
 - [x] 在 `package.json` 填入真实的 `author`、`repository.url`、`homepage`。`name` 已是 `dsh-sideink`，`private` 已移除，`publishConfig.access` 为 `public`。
+- [x] 发布 `dsh-sideink@2.0.0` 到 npm，确认 `latest` 指向 `2.0.0`，并从 registry 全新安装验证。
 - [ ] 准备真实使用截图：打开一篇带公式、表格、图片的 Markdown，再截一张批注面板或“发给助手”的真实效果；遮盖私人路径和内容。
-- [ ] 建 Git tag，例如 `v2.0.0`。
+- [x] 建 Git tag `v2.0.0` 并发布 GitHub Release。
 
-### 发布 npm
+### 发布 npm（当前版本已完成；以下用于后续版本）
 
 ```sh
 cd dsh-sideink
@@ -46,7 +47,7 @@ npm publish --access public
 npm view dsh-sideink version dist-tags
 ```
 
-`dsh-sideink` 没有运行时 npm 依赖，CodeMirror、KaTeX、Marked 已打进 `lib/client.js`；请保留构建产物一起发布。`prepublishOnly` 会在发布前重新构建、类型检查并运行测试。发布前先重新检查一次 npm 名称占用情况。GitHub 仓库和源码已经公开；npm 登录、发布和社区提交仍需由账号所有者完成。
+`dsh-sideink` 没有运行时 npm 依赖，CodeMirror、KaTeX、Marked 已打进 `lib/client.js`；请保留构建产物一起发布。`prepublishOnly` 会在发布前重新构建、类型检查并运行测试。GitHub 仓库和 npm `2.0.0` 已经公开；后续版本发布和社区索引提交仍需由账号所有者完成。
 
 ### 提交社区索引
 
@@ -93,7 +94,7 @@ npm view dsh-sideink version dist-tags
       "versions": [
         {
           "version": "2.0.0",
-          "publishTimestamp": 1798443000,
+          "publishTimestamp": 1798448967,
           "source": { "type": "npm" },
           "engines": { "dsh": "^0.4.0-rc.1" }
         }
@@ -113,8 +114,9 @@ npm view dsh-sideink version dist-tags
 - 去掉 `private`，加入 npm 检索关键词、MIT 许可证和发布文件清单
 - 图标、双语元数据、安装与使用文档、真实 UI 测试
 - 公开 GitHub 仓库、仓库/主页/作者元数据、npm 检索关键词与发布前自动检查
+- 已公开发布 `dsh-sideink@2.0.0`，registry `latest` 已确认，自动生成的 `0.0.0-stage` 占位版本已标记弃用
 
 尚未执行（需要你的账号或明确授权）：
 
-- 没有替你执行 `npm login` 或 `npm publish`
 - 没有替你提交社区索引申请
+- 本次首次发布使用了带 Bypass 2FA 的临时 Granular Access Token；发布完成后应立即在 npm token 页面撤销该 token，并清理本机临时凭据
