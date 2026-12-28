@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "SideInk · Markdown 实时编辑器",
+    "description": "SideInk 是 DSH 右侧栏里的原生 Markdown 实时编辑器：Obsidian 风格即时预览、公式、表格、本地图片、自动保存与冲突保护；选中文字即可添加行级批注并发送到当前对话。点击文件树中的 .md 链接即可自动打开，无需额外调用工具。",
+    "detail": "README.zh.md"
+  }
+}

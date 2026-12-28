@@ -1,0 +1,88 @@
+{
+  "name": "dsh-sideink",
+  "version": "2.0.0",
+  "description": "SideInk is an Obsidian-style live Markdown editor for the DeepSeek Harness right sidebar, with inline comments sent to chat, math, local images, auto-save and conflict protection.",
+  "author": "Xiaodi Li (aadimao1030)",
+  "homepage": "https://github.com/aadimao1030/dsh-sideink#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aadimao1030/dsh-sideink.git"
+  },
+  "bugs": {
+    "url": "https://github.com/aadimao1030/dsh-sideink/issues"
+  },
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "markdown",
+    "markdown-editor",
+    "live-preview",
+    "obsidian-style",
+    "comments",
+    "sidebar",
+    "katex",
+    "codemirror"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "main": "./src/host/index.js",
+  "exports": {
+    ".": "./src/host/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "src/host",
+    "lib/client.js",
+    "locale/*.json",
+    "docs",
+    "README.md",
+    "README.zh.md",
+    "PUBLISHING.md",
+    "cordis.patch.yml",
+    "icon.svg",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run build && npm run typecheck && npm test",
+    "prepublishOnly": "npm run check"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-session",
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
+    }
+  },
+  "devDependencies": {
+    "@codemirror/commands": "^6.11.2",
+    "@codemirror/search": "^6.7.3",
+    "@codemirror/state": "^6.7.6",
+    "@codemirror/view": "^6.44.5",
+    "@types/react": "^19.2.0",
+    "esbuild": "^0.25.0",
+    "katex": "^0.16.21",
+    "marked": "^15.0.7",
+    "typescript": "^5.9.0"
+  }
+}

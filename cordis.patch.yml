@@ -1,0 +1,4 @@
+# One Host row; the package manifest's dsh.client declaration adds the browser half.
+- insert:
+    - id: sideink
+      name: 'dsh-sideink'
